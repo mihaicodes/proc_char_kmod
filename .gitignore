@@ -1,0 +1,15 @@
+# Kernel module build files
+*.o
+*.ko
+*.mod.c
+*.mod
+*.mod.o
+modules.order
+Module.symvers
+.tmp_versions/
+.*.cmd
+*.symtypes
+
+# Python cache if you have scripts
+__pycache__/
+*.pyc
